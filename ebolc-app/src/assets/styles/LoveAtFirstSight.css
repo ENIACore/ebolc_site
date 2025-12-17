@@ -1,0 +1,17 @@
+/* Background image with repeat pattern */
+.love-page-body {
+    background-image: url('../img/heart_background.jpg');
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    min-height: 100vh;
+}
+
+/* Text shadow for title */
+.love-title {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Box shadow for photo */
+.love-photo {
+    box-shadow: 0 8px 20px rgba(255, 107, 157, 0.4);
+}
